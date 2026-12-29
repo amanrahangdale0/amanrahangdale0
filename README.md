@@ -23,6 +23,8 @@ I build full-stack apps with **React, TypeScript, and Node.js** and work with **
 | **Engineering Systems Handbook** | A public reference for architecture, system design, algorithms, and engineering templates. | [Read online](https://engineering-systems-handbook.vercel.app) / [Source](https://github.com/amanrahangdale0/engineering-systems-handbook) |
 | **Dev Companion** | A browser editor, file explorer, and demo assistant. | [Live demo](https://dev-companion-workspace.vercel.app) / [Source](https://github.com/amanrahangdale0/dev-companion-workspace) |
 | **Comet Storefront Demo** | A sample storefront with an anonymous simulated checkout. | [Live demo](https://comet-storefront-demo.vercel.app) / [Source](https://github.com/amanrahangdale0/comet-storefront-demo) |
+| **Study Flow** | A student task planner with progress and browser-local storage. | [Live demo](https://study-flow-aman.vercel.app) / [Source](https://github.com/amanrahangdale0/study-flow-task-manager) |
+| **Obsidian Finance** | An income and expense dashboard with filterable sample transactions. | [Live demo](https://obsidian-finance-tracker.vercel.app) / [Source](https://github.com/amanrahangdale0/obsidian-finance-tracker) |
 
 ## 02 / Stack
 
