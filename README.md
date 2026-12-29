@@ -6,7 +6,8 @@
   <a href="#01--projects">Projects</a> /
   <a href="#02--stack">Stack</a> /
   <a href="#03--activity">Activity</a> /
-  <a href="https://www.linkedin.com/in/amanrahangdale0/">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/amanrahangdale0/">LinkedIn</a> /
+  <a href="assets/ascii-art.txt">ASCII source</a>
 </p>
 
 I build full-stack apps with **React, TypeScript, and Node.js** and work with **Java** on the backend. I’m finishing my computer science engineering degree and looking for full-stack or Java backend roles.
