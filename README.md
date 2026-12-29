@@ -17,10 +17,12 @@ I build full-stack apps with **React, TypeScript, and Node.js** and work with **
 | Project | What I built | Open |
 | :--- | :--- | :--- |
 | **ADPT** | An AI study planner for creating schedules and following progress. Our team won the paper presentation category at Aethron 1.0. | [Live demo](https://adptfinalnew.vercel.app) |
-| **Pluto.ai** | A résumé builder and analyzer that gives feedback section by section. | [Live demo](https://plutoai-ashy.vercel.app) / [Source](https://github.com/amanrahangdale0/pluto-ai-resume-builder) |
+| **Pluto.ai** | A résumé builder and analyzer that gives feedback section by section. | [Live demo](https://pluto-ai-resume-builder.vercel.app) / [Source](https://github.com/amanrahangdale0/pluto-ai-resume-builder) |
 | **Testophy** | Mock tests and practice for Indian competitive exams. | [Live demo](https://testophytest.vercel.app) |
-| **UniVault** | A portfolio and academic tracker for students, with Supabase on the backend. | [Live demo](https://uni-vault-kohl.vercel.app) / [Fusion source](https://github.com/amanrahangdale0/univault-fusion) |
-| **Engineering Systems Handbook** | A public reference for architecture, system design, algorithms, and engineering templates. | [Repository](https://github.com/amanrahangdale0/engineering-systems-handbook) |
+| **UniVault** | A portfolio and academic tracker for students, with Supabase on the backend. | [Live demo](https://univault-student-portfolio.vercel.app) / [Fusion source](https://github.com/amanrahangdale0/univault-fusion) |
+| **Engineering Systems Handbook** | A public reference for architecture, system design, algorithms, and engineering templates. | [Read online](https://engineering-systems-handbook.vercel.app) / [Source](https://github.com/amanrahangdale0/engineering-systems-handbook) |
+| **Dev Companion** | A browser editor, file explorer, and demo assistant. | [Live demo](https://dev-companion-workspace.vercel.app) / [Source](https://github.com/amanrahangdale0/dev-companion-workspace) |
+| **Comet Storefront Demo** | A sample storefront with an anonymous simulated checkout. | [Live demo](https://comet-storefront-demo.vercel.app) / [Source](https://github.com/amanrahangdale0/comet-storefront-demo) |
 
 ## 02 / Stack
 
