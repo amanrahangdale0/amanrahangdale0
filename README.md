@@ -1,12 +1,27 @@
+<div align="center">
+
 # Aman Rahangdale
 
-<img src="assets/terminal-profile.svg" alt="ASCII name and portrait of Aman Rahangdale" width="1080">
+**Full-stack and Android developer · Java, TypeScript, React**
 
-I build full-stack and mobile applications with **TypeScript, React, Node.js, and Java**. My projects include an offline-first Android app for farmers, study and exam-prep tools, and an open engineering handbook. I’m finishing my computer science engineering degree and open to full-stack or Java backend roles.
+[Portfolio](https://amanrahangdale.vercel.app) · [Project library](https://amanrahangdale.vercel.app/projects/) · [Résumé](https://amanrahangdale.vercel.app/assets/Aman-Rahangdale-Public-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/amanrahangdale0/)
 
-[Project showcase](https://aman-rahangdale-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/amanrahangdale0/) · [ASCII artwork](assets/ascii-art.txt)
+<img src="assets/terminal-profile.svg" alt="Aman Rahangdale’s ASCII name and portrait" width="1080">
 
-## Projects
+</div>
+
+I build Android and web applications, from offline farm records to study tools and developer workspaces. I’m open to full-stack, software engineering, and Java backend roles.
+
+## Start here
+
+| Project | Explore |
+| :--- | :--- |
+| **UPAJ** · Offline Android farm workspace | [Project and signed QA preview](https://amanrahangdale.vercel.app/upaj/) |
+| **ADPT** · AI study planner and Aethron paper-presentation winner | [Project and demo](https://amanrahangdale.vercel.app/adpt/) |
+| **Testophy** · Timed practice for competitive exams | [Project and demo](https://amanrahangdale.vercel.app/testophy/) |
+| **Engineering Systems Handbook** · Architecture, systems design, and DevOps | [Read the handbook](https://engineering-systems-handbook.vercel.app) |
+
+## Project directory
 
 ### Mobile and education
 
@@ -16,7 +31,7 @@ I build full-stack and mobile applications with **TypeScript, React, Node.js, an
 | **ADPT** | An AI study planner with adaptive schedules and progress tracking. Our team won the paper-presentation category at Aethron 1.0. | [Live demo](https://adptfinalnew.vercel.app) |
 | **Testophy** | Mock tests, timed practice and progress tools for Indian competitive exams. | [Live demo](https://testophytest.vercel.app) |
 | **UniVault** | A Firebase-backed portfolio and achievement tracker with a verification workflow for student records. | [Live demo](https://univault-student-portfolio.vercel.app) · [Source](https://github.com/amanrahangdale0/univault-student-portfolio) |
-| **UniVault Fusion** | A separate Supabase implementation with student, faculty and administrator views. Source available. Hosted backend setup is pending. | [Source](https://github.com/amanrahangdale0/univault-fusion) |
+| **UniVault Fusion** | Supabase implementation with student, faculty and administrator views. Hosted backend setup is pending. | [Project](https://amanrahangdale.vercel.app/univault-fusion/) · [Source](https://github.com/amanrahangdale0/univault-fusion) |
 | **Study Flow** | A student task manager for assignments, categories, deadlines and progress, with browser-local storage. | [Live demo](https://study-flow-aman.vercel.app) · [Source](https://github.com/amanrahangdale0/study-flow-task-manager) |
 
 ### Full-stack apps and developer tools
@@ -53,5 +68,7 @@ I build full-stack and mobile applications with **TypeScript, React, Node.js, an
 - **JIT ACM Student Chapter** · [HackBlitz 3.0 Round 1 participant](https://unstop.com/certificate-preview/0fbb24b9-6e06-4149-b483-4472d63c1dc9).
 
 ## GitHub activity
+
+[View my current contribution activity](https://github.com/amanrahangdale0?tab=overview) · [Original ASCII artwork](assets/ascii-art.txt)
 
 <a href="https://github.com/amanrahangdale0?tab=overview"><img src="assets/terminal-activity.svg" alt="ASCII contribution calendar captured 29 December 2026" width="1080"></a>
